@@ -1,0 +1,7 @@
+Date,EmployeeName,Status
+2025-02-01,John,Present
+2025-02-01,Mike,Present
+2025-02-01,David,Absent
+2025-02-02,John,Present
+2025-02-02,Mike,Leave
+2025-02-02,David,Present
