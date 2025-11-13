@@ -6,10 +6,10 @@
 - Reads multiple CSV files from a folder
 - Converts each row into a Java object
 - **Calculates:** 
-- Present days
-- Absent days
-- Leave days
-- Attendance percentage
+   - Present days
+   - Absent days
+   - Leave days
+   - Attendance percentage
 - Shows employees with attendance below 75%
 - Finds the date with the maximum absences
 - Displays everything through a simple menu on the console
